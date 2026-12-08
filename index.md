@@ -4,8 +4,6 @@ title: テガケシ
 permalink: /
 ---
 
-[← hobcraft のアプリ一覧](https://hobcraft.github.io/)
-
 # テガケシ
 
 写真を SNS に載せる前に、写り込んだ場所や身元の手がかりを見つけて、ぼかすお手伝いをする iPhone アプリです。
@@ -34,4 +32,3 @@ iOS 18.0 以上の iPhone。
 - [サポート・よくある質問]({{ site.baseurl }}/support/)
 - [プライバシーポリシー]({{ site.baseurl }}/privacy/)
 
-<div id="other-apps"></div><script src="https://hobcraft.github.io/apps.js"></script><script src="https://hobcraft.github.io/others.js"></script>
