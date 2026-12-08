@@ -12,6 +12,14 @@ permalink: /
 
 **処理はすべて iPhone の中で行います。** 本アプリが写真を送信することはありません。アカウント登録も広告もありません。
 
+<div class="shots">
+  <img src="{{ site.baseurl }}/assets/01_home.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/02_results.png" alt="" loading="lazy">
+  <img src="{{ site.baseurl }}/assets/04_confirm.png" alt="" loading="lazy">
+</div>
+
+ほかの画面は [App Store](https://apps.apple.com/jp/app/id6839975214) で見られます。
+
 ## できること
 
 - 写真を選ぶと（一度に 10 枚まで）、次の手がかりを自動で探します
